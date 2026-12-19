@@ -8,6 +8,10 @@ TritFlow turns a Verilog-like balanced-ternary HDL into a layout on the open [Op
 
 Choose **Runtime → Run all** in Colab. Setup installs the pinned tools and PDK; larger scaling studies and the framed chip are recorded results. Wire capacitance is estimated from geometry. The notebook states the measurement conditions and limits.
 
+**ISHI-kai talk · December 19, 2026** — [初めてのテープアウト with LLM (PDF, Japanese, 26 MB)](https://raw.githubusercontent.com/PenguinEino/tritflow/main/docs/talks/2026-12-19-ishi-kai.pdf)
+
+The PDF shows still frames from the chip gallery (p. 1), the zoom from the CPU layout to a single inverter (p. 8), and the VGA output simulation (p. 30).
+
 Repository layout:
 
 - `notebook/v3/`: English/Japanese notebooks, narratives and their builder.
